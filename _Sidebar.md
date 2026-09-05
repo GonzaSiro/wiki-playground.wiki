@@ -1,4 +1,4 @@
-### 🏠 [Home](Home)
+### [Home](Home)
 
 **[00 - Project Status](00-Project-Status)**
 
